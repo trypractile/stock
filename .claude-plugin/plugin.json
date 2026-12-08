@@ -1,0 +1,10 @@
+{
+  "name": "stock",
+  "description": "A running stock count for small product businesses. Lives in a Google Sheet you own. You talk, Claude keeps the log: sales, markets, bundles, reserve stock, wholesale and stocktakes.",
+  "version": "0.1.0",
+  "author": { "name": "Practile", "url": "https://trypractile.com" },
+  "homepage": "https://github.com/trypractile/stock",
+  "repository": "https://github.com/trypractile/stock",
+  "license": "MIT",
+  "keywords": ["stock", "inventory", "google-sheets", "small-business", "shopify", "markets"]
+}

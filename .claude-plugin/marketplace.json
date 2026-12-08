@@ -1,0 +1,11 @@
+{
+  "name": "practile",
+  "owner": { "name": "Practile" },
+  "plugins": [
+    {
+      "name": "stock",
+      "source": "./",
+      "description": "A running stock count for small product businesses, kept in a Google Sheet you own."
+    }
+  ]
+}
