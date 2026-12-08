@@ -263,7 +263,9 @@ Show the owner the product list and the bundle list before you save them.
 Stock starts as entry 1, reason `opening`, dated today.
 
 - If you read stock numbers from the store, those are the numbers for the place of kind `sale`. Show them and ask if they look right.
-- Ask what is in each other place. "About 200 of each in Reserve" is not good enough to save. Ask for a count, or leave that place at zero for now and tell the owner to run a count later. Say plainly that the totals are only as good as this first count.
+- For each other place, use the best number the owner already has, in this order: a stock sheet or file they keep, what they ordered minus what they put in the store, or their rough figure. Do not make them count everything before they can start.
+- Mark every number that is not a real count: put `Estimate` in the note. Tell the owner once, plainly: the totals are only as good as these numbers, and the first count of each place will correct them. A count never loses history. It just logs the gap.
+- If they have no number at all for a place, leave it at zero and say so.
 - Preview, get a yes, then write the rows to `Movements` from row 2 down, the same way as any other entry (see "How to save an entry" in the main skill). Write to the exact range. Do not use a tool that inserts rows.
 
 ## Step 8: check and hand over
