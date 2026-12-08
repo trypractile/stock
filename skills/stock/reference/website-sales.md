@@ -17,7 +17,7 @@ If you have no store connector, say so in one line and offer two other ways:
 2. Ask the store for orders made after that point, oldest first. Leave out cancelled orders.
 3. Read `Movements!H2:H` once, so you know which order numbers are already logged. Skip any order whose number is there.
 4. For each order line:
-   - Match the line's sku to `Products!A`. If the line has no sku, try the exact product name. If neither matches, do not log it. Put it on the "could not match" list.
+   - Match the line to a product in this order: the store's variant id against `Products!J` (`store_id`), then the line's sku against `Products!A`, then the exact product and variant name against `Products!B`. If none matches, do not log it. Put it on the "could not match" list. If it is a new product, offer to add it.
    - If the matched product is a bundle, split it into its parts as in the Bundles section of the main skill.
    - Row: date = the order date, `sale`, minus qty, `ref` = the order number, `unit_price` = the price paid per unit after discounts if the store gives it.
    - Place: the place of kind `sale`.

@@ -35,10 +35,10 @@ Write these as plain values in row 1.
 entry | date | sku | place | qty | reason | channel | ref | bundle | unit_price | note | void | logged
 ```
 
-**Products** `A1:I1`
+**Products** `A1:J1`
 
 ```
-sku | name | group | type | status | min_stock | unit_cost | sell_price | note
+sku | name | group | type | status | min_stock | unit_cost | sell_price | note | store_id
 ```
 
 **Bundles** `A1:D1`
@@ -242,12 +242,15 @@ If your tools cannot format, skip this. Everything still works.
 
 Write the products into `Products` from row 2.
 
+- `store_id`: if the products came from the online store, the store's own id for that exact variant. Website sales are matched on this first, so fill it whenever you can. Many small stores have no skus at all. That is fine: the id does the matching.
 - `sku`: use the store's sku if the product has one. If not, make a short one in capitals with no spaces, like `MUG-FERN`, and show the owner the list before saving. Every sku must be different.
 - `name`: the name the owner uses when they talk.
 - `group`: from step 1.
 - `type`: `item`, or `bundle` for sets and multi-buys.
 - `status`: `active`.
 - `min_stock`, `unit_cost`, `sell_price`: fill what you know. Blank is fine. `min_stock` is the number at or below which the Sheet flags `Nearly out`. Ask the owner for one number to use for everything if they do not want to set each one.
+
+If the store has a lot of products (more than about 50), do not load them one by one in chat. Read them all, build the list, and show the owner a summary first: how many products, how many per group, how many have no sku, and which look like bundles. Then save. One-off items, where each piece is unique, get a row each with a stock of one.
 
 One row per thing that is counted on its own. If a product comes in sizes or colours that are counted apart, each gets its own row and sku.
 

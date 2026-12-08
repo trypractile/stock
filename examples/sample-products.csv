@@ -1,10 +1,10 @@
-sku,name,group,type,status,min_stock,unit_cost,sell_price,note
-MUG-FERN,Mug - Fern,Mugs,item,active,10,6.5,24,
-MUG-TUI,Mug - Tui,Mugs,item,active,10,6.5,24,
-MUG-KOWHAI,Mug - Kowhai,Mugs,item,active,10,6.5,24,
-MUG-WAVE,Mug - Wave,Mugs,item,active,10,6.5,24,
-CARD-FERN,Card - Fern,Cards,item,active,20,0.9,6,
-CARD-TUI,Card - Tui,Cards,item,active,20,0.9,6,
-CARD-WAVE,Card - Wave,Cards,item,active,20,0.9,6,
-SET-MUG4,Mug set of 4 (one of each),Mugs,bundle,active,,,80,
-PICK-CARD4,Any 4 cards,Cards,bundle,active,,,20,Customer picks the designs
+sku,name,group,type,status,min_stock,unit_cost,sell_price,note,store_id
+MUG-FERN,Mug - Fern,Mugs,item,active,10,6.5,24,,
+MUG-TUI,Mug - Tui,Mugs,item,active,10,6.5,24,,
+MUG-KOWHAI,Mug - Kowhai,Mugs,item,active,10,6.5,24,,
+MUG-WAVE,Mug - Wave,Mugs,item,active,10,6.5,24,,
+CARD-FERN,Card - Fern,Cards,item,active,20,0.9,6,,
+CARD-TUI,Card - Tui,Cards,item,active,20,0.9,6,,
+CARD-WAVE,Card - Wave,Cards,item,active,20,0.9,6,,
+SET-MUG4,Mug set of 4 (one of each),Mugs,bundle,active,,,80,,
+PICK-CARD4,Any 4 cards,Cards,bundle,active,,,20,Customer picks the designs,

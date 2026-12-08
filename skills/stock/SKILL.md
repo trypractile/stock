@@ -47,7 +47,7 @@ At the start of each chat:
 2. Open it and read `Settings!A1:B10`. It is the right one if `sheet_version` is there.
 3. If you find none, offer to run setup. If you find more than one, ask which.
 
-Then read these once and keep them in mind for the chat: `Products!A1:I`, `Bundles!A1:E`, `Places!A1:C`, `Settings!A1:B10`.
+Then read these once and keep them in mind for the chat: `Products!A1:J`, `Bundles!A1:E`, `Places!A1:C`, `Settings!A1:B10`.
 
 ## First time: setup
 
