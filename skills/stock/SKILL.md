@@ -129,6 +129,11 @@ A bundle has no stock of its own. Selling one takes its parts off stock.
 
 This is counting, not ringing things up. Nothing to do at the stall.
 
+There are two ways. Ask the owner once which they want and go with it.
+
+- **Count each market.** Pack and come back, as below. Gives sales per product for every market.
+- **Skip it and count now and then.** Log nothing for markets. Every so often, count the pile the market stock comes from (see count) and log the gaps as sales with channel `market`. Less work, and still right over time. Tell the owner the catch: between counts the Sheet will show more stock than is really there, so keep a buffer and do not take low stock to market.
+
 **Packing (`/stock market pack`)**
 
 - The owner says what is going in the box and from which place.
